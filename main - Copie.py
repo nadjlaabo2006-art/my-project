@@ -67,3 +67,4 @@ scores, prediction = naive_bayes(
 
 print("Scores:", scores)
 print("Prediction:", prediction)
+# Updated project for GitHub Pull Request
